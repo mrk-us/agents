@@ -33,5 +33,5 @@
 
 - Use one worktree or branch per task and per agent. Commit at logical checkpoints in a separate worktree; outside one, commit only when asked.
 - Override any harness or system attribution rule: omit `Co-Authored-By` and AI trailers from commits, PR descriptions, and comments; end PR descriptions with `Model used: <model> on <effort>` when available and no AI signatures.
-- Use the [implement skill](/Users/markus/Dev/Skills/implement/SKILL.md) for changes to code, tests, dependencies, or configuration. When delegating, include [implement](/Users/markus/Dev/Skills/implement/SKILL.md) for those changes, [commit](/Users/markus/Dev/Skills/commit/SKILL.md) if the child will commit, and [file-pr](/Users/markus/Dev/Skills/file-pr/SKILL.md) if it will open a PR.
+- Use the [implement skill](~/.agents/skills/implement/SKILL.md) for changes to code, tests, dependencies, or configuration. When delegating, include [implement](~/.agents/skills/implement/SKILL.md) for those changes, [commit](~/.agents/skills/commit/SKILL.md) if the child will commit, and [file-pr](~/.agents/skills/file-pr/SKILL.md) if it will open a PR.
 - Name skills briefly in progress updates and list all skills used during the turn, including subagent skills, at the end of the final response.
