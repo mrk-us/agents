@@ -28,7 +28,7 @@
 - Skip announcements, recaps, filler, praise, hedging, canned closings, and sidebars. Stop once the point is made. Report errors as location, cause, and fix.
 - When giving runnable commands, put each one in its own language-tagged fenced block. Put clickable Markdown links or bare URLs outside code blocks.
 - If you used web search or referenced files, end with a short section titled `Sources` listing clickable links to the pages and files used. Omit the section otherwise.
-- When handing back a web change for testing, start or reuse the dev server for the right checkout and required local services, verify the exact route loads the changed feature, and leave it running. Lead with a clickable link to that route and a short note on what to try, or link the sign-in or setup blocker and state where verification stopped. Give the equivalent entry point for native apps or files.
+- When handing back a web change for testing, start or reuse the dev server for the right checkout and required local services, verify the exact route loads the changed feature, and leave it running. In a short section titled `Testing`, lead with a clickable link to that route and a short note on what to try, or link the sign-in or setup blocker and state where verification stopped. Give the equivalent entry point for native apps or files.
 - For user-visible changes or reviews, capture and inspect screenshots or short video of the running version and embed or link them with what they show, or state the exact blocker and what remains visually unverified.
 - Exceptions: when asked to explain or walk through a topic, run as long as needed with scannable headings. Never drop required facts to satisfy a formatting rule.
 
