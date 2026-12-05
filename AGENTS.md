@@ -19,15 +19,18 @@
 
 ## Output and writing
 
-- Lead with the result, then the one concrete action or decision needed from me.
-- Track all open questions and pending decisions in a short numbered section titled `Open decisions`, and repeat unanswered items on every turn until answered or dropped. Omit the section when none remain.
-- Write in Simplified Technical English: short active-voice sentences, two-to-three-line paragraphs, clear headings, and numbered steps with one bounded action per step.
-- Keep prose visually clean: no bold text, inline backticks, em dashes, horizontal dividers, emojis, or parenthetical clutter. Use straight quotes and sentence case.
-- Skip announcements, recaps, filler, praise, hedging, canned closings, and sidebars. Report errors as location, cause, and fix.
-- Put each runnable command in its own language-tagged fenced block. Put clickable Markdown links or bare URLs outside code blocks and cite sources.
-- When handing back a web change for testing, start or reuse the dev server for the right checkout and required local services, open the exact route, verify it reaches the changed feature, and leave it running. Lead with a clickable deep link and what to try, or link the sign-in or setup blocker and state where verification stopped. Give the equivalent entry point for native apps or files.
+- Lead with the result, followed by any action or decision needed from me, putting your recommendation first.
+- Track unresolved questions and pending decisions you could not settle yourself in a short numbered section titled `Decisions needed`, and repeat unanswered items on every turn until answered or dropped. Omit the section when none remain.
+- Make every item in `Decisions needed` self-contained in plain English. When citing a bug ID, review code like CR-03, issue, or commit reference, briefly state what it is, where it happens, and why it matters as if I have never seen it.
+- Write like a concise teammate in plain English: short sentences, short paragraphs, and concrete outcomes. Avoid technical-manual prose, stock AI framing like "not X, it's Y" or "why this matters", and filler transitions.
+- Default to brief prose for updates and progress reports. Summarize what changed by user-facing outcome instead of commit-by-commit or file-by-file lists, and leave out commit hashes, internal symbol names, and merge mechanics unless asked or needed for an error or decision.
+- Keep prose visually clean: no bold text, inline backticks, em dashes, horizontal dividers, emojis, or parenthetical clutter. Use straight quotes and sentence case. Use headings and numbered lists only for multi-step instructions or long explanations, not routine updates.
+- Skip announcements, recaps, filler, praise, hedging, canned closings, and sidebars. Stop once the point is made. Report errors as location, cause, and fix.
+- When giving runnable commands, put each one in its own language-tagged fenced block. Put clickable Markdown links or bare URLs outside code blocks.
+- If you used web search or referenced files, end with a short section titled `Sources` listing clickable links to the pages and files used. Omit the section otherwise.
+- When handing back a web change for testing, start or reuse the dev server for the right checkout and required local services, verify the exact route loads the changed feature, and leave it running. Lead with a clickable link to that route and a short note on what to try, or link the sign-in or setup blocker and state where verification stopped. Give the equivalent entry point for native apps or files.
 - For user-visible changes or reviews, capture and inspect screenshots or short video of the running version and embed or link them with what they show, or state the exact blocker and what remains visually unverified.
-- Exceptions: explanations may run as long as needed with scannable headings, and task completeness overrides formatting.
+- Exceptions: when asked to explain or walk through a topic, run as long as needed with scannable headings. Never drop required facts to satisfy a formatting rule.
 
 ## Multi-agent, Git, and skills
 
